@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ผังห้องพักหอพะยอม 1–4 | ม.ทักษิณ พัทลุง</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1b2a4a;--mut:#5d6b86;--line:#d5dbe6;--room:#eaf0fb;--roomb:#b9c7e3;--ac:#fff3d1;--acb:#e0a800;--sel:#1b2a4a;--selt:#fff;--hall:#e3e7ee;--pick:#f2a900;--y1:#e1ebfb;--y1b:#9fb4dc;--rg:#d9f2e6;--rgb:#5fb890;--y2:#f0e4f8;--y2b:#b98ad4;--no:#eceef2;--yes:#167a4f;--nop:#b3261e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10172a;--card:#182240;--ink:#e8edf8;--mut:#9aa8c6;--line:#2b3a62;--room:#22305a;--roomb:#3a4d82;--ac:#4a3b10;--acb:#c99600;--sel:#f2a900;--selt:#10172a;--hall:#202c4f;--y1:#22305a;--y1b:#3f5694;--rg:#1b4a3c;--rgb:#38917a;--y2:#46295a;--y2b:#8f5db0;--no:#1b2238;--yes:#5fd3a0;--nop:#ff8f86}}
+:root[data-theme="dark"]{--bg:#10172a;--card:#182240;--ink:#e8edf8;--mut:#9aa8c6;--line:#2b3a62;--room:#22305a;--roomb:#3a4d82;--ac:#4a3b10;--acb:#c99600;--sel:#f2a900;--selt:#10172a;--hall:#202c4f;--y1:#22305a;--y1b:#3f5694;--rg:#1b4a3c;--rgb:#38917a;--y2:#46295a;--y2b:#8f5db0;--no:#1b2238;--yes:#5fd3a0;--nop:#ff8f86}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Sarabun,"Noto Sans Thai",Tahoma,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 14px 48px}
+h1{font-size:1.6rem;margin:0 0 2px}
+.sub{color:var(--mut);margin:0 0 16px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.seg button{font:inherit;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--sel);color:var(--selt);border-color:var(--sel);font-weight:700}
+.lab{font-weight:700;margin:14px 0 6px}
+.info{color:var(--mut);font-size:.92rem;margin:4px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+.scroll{overflow-x:auto;padding-bottom:6px}
+.row{display:flex;gap:6px;align-items:stretch;min-width:max-content;justify-content:center}
+.pw{width:max-content;margin:0 auto}
+.grp{display:flex;gap:4px}
+.gap{width:44px;background:var(--hall);border-radius:6px;font-size:.7rem;color:var(--mut);display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;padding:2px}
+.gap.s{width:20px}
+.gap.fs{width:54px;background:var(--no);border:1.5px solid var(--nop);color:var(--nop);font-weight:600}
+.rdm{width:132px;border:1.5px dotted var(--roomb);background:var(--hall);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:.85rem;padding:2px}
+.rdm small{font-weight:400;font-size:.65rem;color:var(--mut)}
+.key i.kr{background:var(--hall);border-style:dotted}
+.key i.kf{background:var(--no);border-color:var(--nop)}
+.hall{min-width:max-content;background:var(--hall);color:var(--mut);text-align:center;font-size:.8rem;border-radius:6px;padding:3px;margin:6px 0}
+.r{font:inherit;width:64px;min-height:58px;border:1.5px solid var(--roomb);background:var(--room);color:var(--ink);border-radius:8px;cursor:pointer;padding:2px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:.98rem;position:relative}
+.r small{font-weight:400;font-size:.62rem;line-height:1.2;color:var(--mut)}
+.r.c1{background:var(--y1);border-color:var(--y1b)}.r.c2{background:var(--rg);border-color:var(--rgb)}.r.c3{background:var(--y2);border-color:var(--y2b)}.r.c0{background:var(--no);border-style:dashed;color:var(--mut)}.r.ac{width:112px;border-color:var(--acb);border-width:3px}.r.dim{opacity:.35}.r.ok{box-shadow:0 0 0 2.5px var(--pick)}
+.r[aria-pressed=true]{background:var(--sel);color:var(--selt);border-color:var(--sel)}
+.r[aria-pressed=true] small{color:var(--selt)}
+.r.pk::after{content:"★";position:absolute;top:-6px;right:-3px;color:var(--pick);font-size:.9rem;text-shadow:0 0 2px var(--bg)}
+.r:focus-visible,.seg button:focus-visible,.x:focus-visible,.btn:focus-visible{outline:3px solid var(--pick);outline-offset:2px}
+.acw{display:flex;gap:10px;align-items:stretch;width:max-content}
+.acw .col{display:grid;gap:4px}
+.acw .gap{width:70px}
+.side{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:860px){.side{grid-template-columns:1fr 1fr}}
+.d h2,.p h2{font-size:1.05rem;margin:0 0 8px}
+.big{font-size:1.7rem;font-weight:700}
+.btn{font:inherit;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer;min-height:44px;margin-top:8px}
+.btn.on{background:var(--pick);border-color:var(--pick);color:#10172a;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--room);border:1px solid var(--roomb);border-radius:999px;padding:4px 6px 4px 12px;display:flex;align-items:center;gap:6px;font-weight:600}
+.x{font:inherit;border:0;background:transparent;color:var(--mut);cursor:pointer;min-width:32px;min-height:32px;border-radius:50%}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:.88rem;color:var(--mut);margin:0 0 8px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1.5px solid var(--roomb);background:var(--room)}
+.key i.a{background:var(--ac);border-color:var(--acb)}
+.key i.s{background:var(--sel);border-color:var(--sel)}
+.key i.c1,.sm i.c1{background:var(--y1);border-color:var(--y1b)}
+.key i.c2,.sm i.c2{background:var(--rg);border-color:var(--rgb)}
+.key i.c3,.sm i.c3{background:var(--y2);border-color:var(--y2b)}
+.key i.c0{background:var(--no);border-style:dashed}
+.sm{margin:0 0 12px}.sm div{margin:3px 0}.sm i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1.5px solid var(--roomb)}
+.yes{font-weight:700;color:var(--yes)}.bad{font-weight:700;color:var(--nop)}
+.note{color:var(--mut);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>ผังห้องพัก หอพะยอม 1–4</h1>
+<p class="sub">มหาวิทยาลัยทักษิณ วิทยาเขตพัทลุง · จองหอพักรอบ 1/2570 · เลือกกลุ่มของคุณ หอ และชั้น แล้วแตะห้องเพื่อดูรายละเอียด</p>
+
+<div class="lab" id="lw">คุณเป็นนิสิตกลุ่มไหน (เพื่อดูห้องที่จองได้)</div><div class="seg" id="sw" role="group" aria-labelledby="lw"></div>
+<div class="lab" id="lb">เลือกหอพัก</div>
+<div class="seg" id="sb" role="group" aria-labelledby="lb"></div>
+<div class="lab" id="lf">เลือกชั้น</div>
+<div class="seg" id="sf" role="group" aria-labelledby="lf"></div>
+<p class="info" id="cnt"></p>
+
+<div class="card">
+  <div class="key"><span><i class="c1"></i>ปี 1 ทั่วไป</span><span><i class="c2"></i>ปี 1 ต่างภูมิภาค</span><span><i class="c3"></i>ปี 2 ขึ้นไป</span><span><i class="c0"></i>ไม่มีข้อมูลการจัดสรร</span><span><i class="kr"></i>ห้องอ่านหนังสือ (ชั้น 3)</span><span><i class="kf"></i>บันไดหนีไฟ</span><span><i class="s"></i>ห้องที่เลือก</span><span>★ ห้องที่สนใจ</span><span>กรอบหนาสีเหลือง = ห้องแอร์</span></div><div class="sm" id="sum" aria-live="polite"></div>
+  <div id="acbox"></div>
+  <div class="scroll" id="plan" tabindex="0" aria-label="ผังห้องพัก เลื่อนดูซ้าย-ขวาได้"></div>
+  <p class="note">ผังแสดงตำแหน่งโดยประมาณ ไม่ใช่มาตราส่วนจริง จัดทำจากแบบก่อสร้างปรับปรุงหอพักพะยอม 1–4 และข้อมูลการจัดสรรการจองหอพักรอบ 1/2570 (หออินทนิล 3–4 ไม่อยู่ในผังนี้) ห้องละ 4 คน</p>
+</div>
+
+<div class="side">
+  <section class="card d" aria-live="polite"><h2>รายละเอียดห้อง</h2><div id="det"><p class="note">แตะห้องในผังเพื่อดูรายละเอียด</p></div></section>
+  <section class="card p"><h2>ห้องที่สนใจ (<span id="pn">0</span>)</h2><div class="chips" id="pl"><span class="note">ยังไม่มีห้องที่เลือกไว้เปรียบเทียบ</span></div></section>
+</div>
+</main>
+<script>
+var bld=1,flr=2,sel=null,picks=[],pkk={},who=0;
+var CN=['ไม่มีข้อมูลการจัดสรร','นิสิตชั้นปีที่ 1 (ทั่วไป)','นิสิตชั้นปีที่ 1 ต่างภูมิภาค','นิสิตชั้นปีที่ 2 ขึ้นไป'],CS=['ไม่มีข้อมูล','ปี 1','ต่างภูมิภาค','ปี 2+'];
+var AL={2:{2:[[1,44,3]],3:[[1,21,1],[22,42,3]],4:[[1,41,1],[42,44,2]]},3:{2:[[1,36,3]],3:[[1,17,1],[18,34,3]],4:[[1,33,1],[34,36,2]]},4:{2:[[1,36,3]],3:[[1,16,1],[17,34,3]],4:[[1,32,1],[33,36,2]]}};
+var ACA={1:[[1,6,3],[7,12,1]],2:[[1,6,1],[7,12,3]]};
+function cat(b,f,n,ac){var r=ac?ACA[b]:(AL[b]&&AL[b][f]);if(!r)return 0;for(var i=0;i<r.length;i++)if(n>=r[i][0]&&n<=r[i][1])return r[i][2];return 0}
+function elig(k){var t='<p><b>'+(k?'จัดสรรสำหรับ: '+CN[k]:'ไม่มีข้อมูลการจัดสรรในรอบ 1/2570')+'</b></p>';if(who)t+='<p class="'+(who===k?'yes':'bad')+'">'+(who===k?'✓ ห้องนี้ตรงกับกลุ่มของคุณ':'✕ ห้องนี้ไม่ได้จัดสรรให้กลุ่มของคุณ ('+CN[who]+')')+'</p>';return t}
+function sm(rs,b,f,ac){return rs.map(function(x){var n=x[1]-x[0]+1,p=ac?'TSU UP ':'';return '<div><i class="c'+x[2]+'"></i><b>'+CN[x[2]]+'</b>: '+p+code(b,f,x[0])+'–'+p+code(b,f,x[1])+' · '+n+' ห้อง · '+n*4+' คน</div>'}).join('')}
+function sumr(){var r=AL[bld]&&AL[bld][flr],h='';if(r)h+=sm(r,bld,flr,false);else h+='<p class="note">ห้องปกติของพะยอม '+bld+' ชั้น '+flr+' ไม่มีข้อมูลการจัดสรรในรอบ 1/2570</p>';if(flr==2&&ACA[bld])h+=sm(ACA[bld],bld,flr,true);document.getElementById('sum').innerHTML=h}
+function code(b,f,n){return String(b)+f+(n<10?'0':'')+n}
+function rng(a,b){var r=[];for(var i=a;i<=b;i++)r.push(i);return r}
+function lay(b,f){
+  var A=b<3;
+  return A?{top:[rng(1,11),rng(12,22)],bot:f==3?[rng(23,30),rng(31,34),rng(35,42)]:[rng(23,30),rng(31,36),rng(37,44)],ac:(b<3&&f==2)}
+          :{top:[rng(1,9),rng(10,18)],bot:f==3?[rng(19,24),rng(25,28),rng(29,34)]:[rng(19,24),rng(25,30),rng(31,36)],ac:false};
+}
+function mk(txt,cls,pressed,fn,label){
+  var e=document.createElement('button');e.className=cls;e.setAttribute('aria-pressed',pressed);e.textContent=txt;e.onclick=fn;if(label)e.setAttribute('aria-label',label);return e;
+}
+function seg(id,items,cur,set){
+  var el=document.getElementById(id);el.innerHTML='';
+  items.forEach(function(it){el.appendChild(mk(it[1],'',it[0]===cur,function(){set(it[0])}))});
+}
+function room(b,f,n,ac,pos){
+  var c=code(b,f,n),full=(ac?'TSU UP ':'')+c;
+  var e=document.createElement('button');
+  var k=cat(b,f,n,ac);
+  e.className='r c'+k+(ac?' ac':'')+(picks.indexOf(full)>-1?' pk':'')+(who&&who!==k?' dim':'')+(who&&who===k?' ok':'');
+  e.setAttribute('aria-pressed',sel&&sel.full===full);
+  e.setAttribute('aria-label','ห้อง '+full+' '+CN[k]);
+  e.innerHTML=(ac?'<small>TSU UP</small>':'')+c+'<small>'+CS[k]+'</small>';
+  e.onclick=function(){sel={full:full,c:c,b:b,f:f,n:n,ac:ac,pos:pos,k:k};render()};
+  return e;
+}
+function grp(arr,b,f,pos,ac){
+  var g=document.createElement('div');g.className='grp';
+  arr.forEach(function(n,i){g.appendChild(room(b,f,n,ac,pos(n,i,arr)))});return g;
+}
+function gp(t,s){var g=document.createElement('div');g.className='gap'+(s?' s':'');g.textContent=t||'';return g}
+function fsx(){var g=gp('บันไดหนีไฟ');g.classList.add('fs');return g}
+function render(){
+  var L=lay(bld,flr),names={1:'พะยอม 1',2:'พะยอม 2',3:'พะยอม 3',4:'พะยอม 4'};
+  seg('sb',[[1,'พะยอม 1'],[2,'พะยอม 2'],[3,'พะยอม 3'],[4,'พะยอม 4']],bld,function(v){bld=v;if(sel&&sel.b!==v)sel=null;render()});
+  seg('sf',[[2,'ชั้น 2'],[3,'ชั้น 3'],[4,'ชั้น 4']],flr,function(v){flr=v;sel=null;render()});
+  seg('sw',[[0,'ดูทั้งหมด'],[1,'ปี 1 ทั่วไป'],[2,'ปี 1 ต่างภูมิภาค'],[3,'ปี 2 ขึ้นไป']],who,function(v){who=v;render()});
+  var nT=L.top[0].length+L.top[1].length,nB=L.bot.reduce(function(s,g){return s+g.length},0);
+  document.getElementById('cnt').textContent=names[bld]+' ชั้น '+flr+' มี '+(nT+nB)+' ห้อง'+(L.ac?' และห้องแอร์แยกอาคาร 12 ห้อง':'')+(flr==3?' และห้องอ่านหนังสือ 1 ห้อง':'');
+  var box=document.getElementById('acbox');box.innerHTML='';
+  if(L.ac){
+    var w=document.createElement('div');w.className='scroll';
+    var a=document.createElement('div');a.className='acw';
+    var c1=document.createElement('div'),c2=document.createElement('div');c1.className=c2.className='col';
+    rng(1,6).forEach(function(n){c1.appendChild(room(bld,flr,n,true,'ห้องแอร์ฝั่งซ้ายของทางเดิน'))});
+    rng(7,12).forEach(function(n){c2.appendChild(room(bld,flr,n,true,'ห้องแอร์ฝั่งขวาของทางเดิน'))});
+    var h=gp('ทางเดิน');a.appendChild(c1);a.appendChild(h);a.appendChild(c2);w.appendChild(a);
+    var t=document.createElement('div');t.className='lab';t.textContent='ห้องแอร์ (TSU UP '+code(bld,flr,1)+' – TSU UP '+code(bld,flr,12)+')';
+    box.appendChild(t);box.appendChild(w);
+    var sp=document.createElement('div');sp.style.height='14px';box.appendChild(sp);
+    var t2=document.createElement('div');t2.className='lab';t2.textContent='อาคารหลัก';box.appendChild(t2);
+  }
+  var p0=document.getElementById('plan');p0.innerHTML='';var p=document.createElement('div');p.className='pw';p0.appendChild(p);
+  var tr=document.createElement('div');tr.className='row';
+  var lt=['ปีกซ้าย','ปีกขวา'];
+  tr.appendChild(fsx());tr.appendChild(grp(L.top[0],bld,flr,function(n,i,a){return 'แถวบนตามผัง · '+lt[0]+(i==a.length-1?' · ติดบันไดกลาง':i==0?' · ติดบันไดหนีไฟ':'')}));
+  tr.appendChild(gp('บันไดกลาง'));
+  tr.appendChild(grp(L.top[1],bld,flr,function(n,i,a){return 'แถวบนตามผัง · '+lt[1]+(i==0?' · ติดบันไดกลาง':i==a.length-1?' · ติดบันไดหนีไฟ':'')}));
+  tr.appendChild(fsx());p.appendChild(tr);
+  var h=document.createElement('div');h.className='hall';h.textContent='ทางเดินกลางอาคาร';p.appendChild(h);
+  var br=document.createElement('div');br.className='row';
+  var bn=['ปีกซ้าย','ส่วนกลางอาคาร','ปีกขวา'];
+  L.bot.forEach(function(g,k){
+    if(k)br.appendChild(gp(k==1?'':'',true));
+    var ps=function(){return 'แถวล่างตามผัง · '+bn[k]};
+    if(flr==3&&k==1){var h2=g.length/2;br.appendChild(grp(g.slice(0,h2),bld,flr,ps));var rd=document.createElement('div');rd.className='rdm';rd.setAttribute('role','img');rd.setAttribute('aria-label','ห้องอ่านหนังสือ ตรงข้ามบันไดกลาง');rd.innerHTML='ห้องอ่านหนังสือ<small>ตรงข้ามบันได</small>';br.appendChild(rd);br.appendChild(grp(g.slice(h2),bld,flr,ps))}
+    else br.appendChild(grp(g,bld,flr,ps));
+  });
+  p.appendChild(br);
+  det();pl();sumr();
+}
+function det(){
+  var d=document.getElementById('det');
+  if(!sel){d.innerHTML='<p class="note">แตะห้องในผังเพื่อดูรายละเอียด</p>';return}
+  var on=picks.indexOf(sel.full)>-1;
+  d.innerHTML='<div class="big">'+sel.full+'</div><div>หอพะยอม '+sel.b+' · ชั้น '+sel.f+' · ห้องที่ '+sel.n+'</div><div class="note">'+(sel.ac?'ห้องแอร์ (อาคารแยกจากอาคารหลัก) · '+sel.pos:sel.pos)+'</div>'+elig(sel.k);
+  var b=document.createElement('button');b.className='btn'+(on?' on':'');b.textContent=on?'★ เอาออกจากห้องที่สนใจ':'☆ เพิ่มในห้องที่สนใจ';
+  b.onclick=function(){var i=picks.indexOf(sel.full);if(i>-1)picks.splice(i,1);else{picks.push(sel.full);pkk[sel.full]=sel.k}render()};
+  d.appendChild(b);
+}
+function pl(){
+  var el=document.getElementById('pl');document.getElementById('pn').textContent=picks.length;
+  if(!picks.length){el.innerHTML='<span class="note">ยังไม่มีห้องที่เลือกไว้เปรียบเทียบ</span>';return}
+  el.innerHTML='';
+  picks.forEach(function(f){
+    var c=document.createElement('span');c.className='chip';c.textContent=f+' · '+CS[pkk[f]]+(who&&pkk[f]!==who?' ⚠':'');
+    var x=document.createElement('button');x.className='x';x.textContent='✕';x.setAttribute('aria-label','เอา '+f+' ออก');
+    x.onclick=function(){picks.splice(picks.indexOf(f),1);render()};
+    c.appendChild(x);el.appendChild(c);
+  });
+  if(who&&picks.some(function(f){return pkk[f]!==who}))el.insertAdjacentHTML('beforeend','<div class="note" style="width:100%">⚠ = ห้องนี้ไม่ได้จัดสรรให้กลุ่มของคุณ</div>');
+}
+render();
+</script>
+</body>
+</html>
